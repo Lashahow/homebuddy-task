@@ -1,0 +1,16 @@
+{
+  "name": "homebuddy-task",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for HomeBuddy kitchen remodeling wizard",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.50.1"
+  }
+}
